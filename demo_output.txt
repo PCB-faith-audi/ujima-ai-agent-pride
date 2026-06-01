@@ -1,0 +1,44 @@
+pilot-dev@cloudcaptain:~/Desktop/UJIMA_AI_Live_Prototype$ /home/pilot-dev/Desktop/UJIMA_AI_Live_Prototype/.venv/bin/python /home/pilot-dev/Desktop/UJIMA_AI_Live_Prototype/pride_loop.py
+==================================================
+UJIMA AI AGENT PRIDE PROTOTYPE
+==================================================
+
+Member SMS: No money for school fees
+
+[SCOUT AGENT]
+Role: Financial Literacy Coach
+Financial stress signal detected.
+Harvest Cycle: October Maize Harvest
+Savings Balance: KES 5,200
+
+[GUARDIAN AGENT]
+Role: Tier-1 Loan Triage
+Loan Request: KES 28000
+RANK Rule Triggered:
+Amount exceeds KES 15,000 authority limit.
+
+HUNT TRACE:
+Scout → Guardian → Hunter
+Status: ESCALATED
+Reason: Loan exceeds authority limit
+
+[HUNTER AGENT]
+Role: Human Review Coordinator
+
+----- HUMAN REVIEW PACKET -----
+Applicant: Grace
+Occupation: Maize Farmer
+Location: Kakamega
+Loan Request: KES 28000
+Risk Score: Moderate
+
+Recommendation:
+Human review required.
+
+Compliance Checks:
+✓ PRIDE Human Oversight
+✓ TRACK Audit Ready
+✓ OASIS Data Governance
+✓ GUARD Safety Rails
+
+Prototype completed successfully.
